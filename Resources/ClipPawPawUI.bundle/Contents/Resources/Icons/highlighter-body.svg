@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="44" viewBox="0 0 32 44" fill="none">
+  <defs>
+    <linearGradient id="barrel" x1="4" y1="0" x2="28" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0E0DD"/>
+      <stop offset="0.16" stop-color="#FAFAF8"/>
+      <stop offset="0.36" stop-color="#FFFFFF"/>
+      <stop offset="0.48" stop-color="#FCFCFA"/>
+      <stop offset="0.66" stop-color="#ECECE9"/>
+      <stop offset="0.80" stop-color="#DCDCD8"/>
+      <stop offset="1" stop-color="#F2F2EF"/>
+    </linearGradient>
+    <linearGradient id="shoulder" x1="0" y1="11" x2="0" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="0.75" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.9" stop-color="#000000" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.02"/>
+    </linearGradient>
+    <path id="neck" d="M12 11H20L21.1 18.1C21.9 22.1 23.8 24 25.9 25.6C27.25 26.65 28 27.2 28 29V34H4V29C4 27.2 4.75 26.65 6.1 25.6C8.2 24 10.1 22.1 10.9 18.1Z"/>
+  </defs>
+  <use xlink:href="#neck" fill="url(#barrel)"/>
+  <use xlink:href="#neck" fill="url(#shoulder)"/>
+  <path d="M12.25 11V5.3C12.25 4.65 12.59 4.11 13.15 3.85L18.3 1.7C19.03 1.39 19.75 1.82 19.75 2.55V11" stroke="#000000" stroke-opacity="0.32" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M4 44V29C4 27.2 4.75 26.65 6.1 25.6C8.2 24 10.1 22.1 10.9 18.1L12 11H20L21.1 18.1C21.9 22.1 23.8 24 25.9 25.6C27.25 26.65 28 27.2 28 29V44M4 35.5C4 34.67 4.67 34 5.5 34H26.5C27.33 34 28 34.67 28 35.5" stroke="#000000" stroke-opacity="0.3" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M5.5 34.65H26.5" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="0.5"/>
+</svg>
